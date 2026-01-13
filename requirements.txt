@@ -1,0 +1,30 @@
+# Задание 5: PDF QA Agent с LangChain
+
+# Основные зависимости LangChain
+langchain>=0.1.0
+langchain-openai>=0.0.2
+langchain-community>=0.0.10
+langchain-classic>=1.0.0
+
+# OpenAI для LLM
+openai>=1.0.0
+
+# PDF обработка
+pypdf>=3.0.0
+pypdfium2>=4.0.0
+
+# OCR для scanned PDF (опционально - выберите один)
+# paddleocr>=2.7.0
+# paddlepaddle>=2.5.0
+easyocr>=1.7.0
+
+# Векторная база данных
+faiss-cpu>=1.7.4
+
+# Веб-интерфейс
+streamlit>=1.28.0
+
+# Утилиты
+python-dotenv>=1.0.0
+tiktoken>=0.5.0
+
